@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Double Take: Lantern Harbor — Spot the Difference</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b1026; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Verdana, sans-serif; }
+  #stage { width: min(100vw, 160vh); aspect-ratio: 1280 / 800; cursor: crosshair; user-select: none; }
+  #stage svg { display: block; }
+  .marker circle { animation: pop 0.45s ease-out; transform-origin: center; transform-box: fill-box; }
+  @keyframes pop { 0% { transform: scale(1.7); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+</style>
+</head>
+<body>
+<div id="stage" aria-label="Double Take spot the difference game"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
